@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafío – Condiciones</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <h1>Desafío – Condiciones</h1>
+
+  <!-- Ejercicio 1 -->
+  <section>
+    <h2>1. Imagen con borde</h2>
+    <p>Haz clic en la imagen para agregar o quitar un borde rojo.</p>
+    <img id="foto" src="/assets/img/pokemon-stickers-1080-x-1080-wallpaper-wq1pb87j85fhgjdm.png" alt="Foto" />
+  </section>
+
+  <!-- Ejercicio 2 -->
+  <section>
+    <h2>2. Contador de Stickers</h2>
+    <p>Ingresa cuántos stickers deseas (máximo 10 en total):</p>
+
+    <div class="stickers">
+      <div>
+        <img src="/assets/img/65668e7995f7960eb1623bd6-funko-pokemon-pikachu-sticker.jpg" alt="Sticker 1">
+        <input id="s1" type="number" min="0" value="0">
+      </div>
+      <div>
+        <img src="/assets/img/94824d8318b697c09d68ebd12f6a0cc6.jpg" alt="Sticker 2">
+        <input id="s2" type="number" min="0" value="0">
+      </div>
+      <div>
+        <img src="/assets/img/ce25399dbed9b55cf698a7fb807c2b5a.jpg" alt="Sticker 3">
+        <input id="s3" type="number" min="0" value="0">
+      </div>
+    </div>
+
+    <button id="btn-stickers">Verificar</button>
+    <p id="resultado-stickers"></p>
+  </section>
+
+  <!-- Ejercicio 3 -->
+  <section>
+    <h2>3. Verificador de Password</h2>
+    <p>Selecciona los tres dígitos (1–9) y presiona ingresar.</p>
+
+    <div class="password">
+      <select id="d1"></select>
+      <select id="d2"></select>
+      <select id="d3"></select>
+    </div>
+
+    <button id="btn-password">Ingresar</button>
+    <p id="resultado-password"></p>
+  </section>
+
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
